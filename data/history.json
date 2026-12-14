@@ -1,5 +1,107 @@
 [
   {
+    "id": "eval_1793016082_6",
+    "timestamp": "Oct 26, 2026 • 05:31 PM",
+    "timestamp_epoch": 1793016082.5313199,
+    "question": "what are the types of topology?",
+    "student_answer": "1. Star Topology\r\n2. Mesh Topology\r\n3. Ring Topology\r\n4. Bus Topology",
+    "max_marks": 5.0,
+    "awarded_marks": 3.66,
+    "percentage_score": 73.2,
+    "status": "limited_evidence",
+    "status_message": "Limited dataset evidence: Moderate similarity (0.34). Evaluation is grounded only in partially matching records.",
+    "evaluation_result": {
+      "status": "limited_evidence",
+      "question": "what are the types of topology?",
+      "student_answer": "1. Star Topology\r\n2. Mesh Topology\r\n3. Ring Topology\r\n4. Bus Topology",
+      "max_marks": 5.0,
+      "awarded_marks": 3.66,
+      "percentage_score": 73.2,
+      "status_message": "Limited dataset evidence: Moderate similarity (0.34). Evaluation is grounded only in partially matching records.",
+      "retrieval_info": {
+        "query": "what are the types of topology?",
+        "best_similarity": 0.3359,
+        "threshold": 0.25,
+        "has_sufficient_evidence": true,
+        "status": "limited_evidence",
+        "message": "Limited dataset evidence: Moderate similarity (0.34). Evaluation is grounded only in partially matching records.",
+        "searched_records_count": 54332,
+        "top_sources": [
+          {
+            "source_id": "train-00000-of-00001.parquet:row-611",
+            "similarity": 0.3359,
+            "file": "train-00000-of-00001.parquet",
+            "row": 611,
+            "question_snippet": "Which topology types does Ethernet support?"
+          },
+          {
+            "source_id": "train-00000-of-00001.parquet:row-13961",
+            "similarity": 0.2342,
+            "file": "train-00000-of-00001.parquet",
+            "row": 13961,
+            "question_snippet": "What is a network topology, and what are the standard configuration types outlined in the text?"
+          },
+          {
+            "source_id": "train-00000-of-00001.parquet:row-27875",
+            "similarity": 0.2291,
+            "file": "train-00000-of-00001.parquet",
+            "row": 27875,
+            "question_snippet": "What is a network topology, and which specific topology types does Ethernet support?"
+          },
+          {
+            "source_id": "train-00000-of-00001.parquet:row-11168",
+            "similarity": 0.2238,
+            "file": "train-00000-of-00001.parquet",
+            "row": 11168,
+            "question_snippet": "What are the main data types allowed for JSON values?"
+          }
+        ]
+      },
+      "reference_answer": "Ethernet supports two topology types: bus and star.",
+      "concept_scores": [
+        {
+          "concept": "Ethernet supports two topology types: bus and star",
+          "max_marks": 5.0,
+          "awarded_marks": 3.66,
+          "semantic_score": 0.6292,
+          "keyword_score": 0.0,
+          "combined_score": 0.6292,
+          "status": "Partial Credit",
+          "matched_keywords": [],
+          "missing_keywords": [],
+          "evidence_snippet": "Bus Topology",
+          "explanation": "Core concept partially addressed; some elaboration or key technical terms are missing."
+        }
+      ],
+      "strengths": [
+        "Partially explained: **Ethernet supports two topology types: bus and star** (3.7/5.0 marks)."
+      ],
+      "missing_concepts": [
+        "All primary concepts were addressed."
+      ],
+      "potential_errors": [
+        "No direct factual contradictions identified based on available dataset evidence."
+      ],
+      "recommendations": [
+        "Excellent performance! Your answer comprehensively covers the expected rubric criteria."
+      ],
+      "improved_answer": "1. Star Topology\r\n2. Mesh Topology\r\n3. Ring Topology\r\n4. Bus Topology\n\n[Refinement based on Dataset Evidence]: To achieve full marks, ensure exact specification of: Ethernet supports two topology types: bus and star.",
+      "source_files": [
+        "train-00000-of-00001.parquet"
+      ],
+      "source_ids": [
+        "train-00000-of-00001.parquet:row-611",
+        "train-00000-of-00001.parquet:row-13961",
+        "train-00000-of-00001.parquet:row-27875",
+        "train-00000-of-00001.parquet:row-11168"
+      ],
+      "scoring_note": "Estimated score based on local dataset evidence. Not an official exam grade. Evaluated under limited dataset coverage; score may be conservative.",
+      "limitations": [
+        "Extracted directly from local dataset record without Gemini generative processing."
+      ]
+    }
+  },
+  {
     "id": "eval_1793001967_5",
     "timestamp": "Oct 26, 2026 • 01:36 PM",
     "timestamp_epoch": 1793001967.0923817,
